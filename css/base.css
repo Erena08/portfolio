@@ -1,0 +1,62 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: "Yohaku";
+  src: url("../fonts/Yohaku-mini-10.01.55") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  color:rgb(247, 236, 221)
+}
+
+/* base.css */
+body {
+  font-family: "Montserrat", system-ui, -apple-system, "Noto Sans JP", sans-serif;
+}
+
+
+/* フェード共通 */
+.page-out {
+  animation: pageOut 0.9s ease forwards;
+}
+
+@keyframes pageOut {
+  to {
+    opacity: 0;
+    filter: blur(14px);
+    transform: scale(1.02);
+  }
+}
+
+.jp {
+  font-family: "Yohaku", "Montserrat", system-ui, -apple-system, "Noto Sans JP", sans-serif;
+}
+
+
+@font-face {
+  font-family: "Yohaku";
+  src: url("../fonts/YohakuMini-R.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Montserrat", system-ui, -apple-system, "Noto Sans JP", sans-serif;
+}
+
+.jp {
+  font-family: "Yohaku", "Montserrat", system-ui, -apple-system, "Noto Sans JP", sans-serif;
+}

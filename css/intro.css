@@ -1,0 +1,51 @@
+
+@charset "UTF-8";
+
+body {
+  background: #ffffff;
+  color: #577C8E;
+}
+
+/* 中央配置 */
+.intro {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-title {
+  margin: 0;
+  font-size: clamp(28px, 6vw, 64px);
+  text-align: center;
+  letter-spacing: 0; /* 和文フォント対策 */
+}
+
+.cursor {
+  margin-left: 2px;
+  animation: blink 0.9s steps(1) infinite;
+}
+
+.jp {
+  font-family: "Yohaku", system-ui, -apple-system, "Noto Sans JP", sans-serif;
+}
+
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ===== フェードアウト ===== */
+.fade-out {
+  animation: fadeOut 1s ease forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}

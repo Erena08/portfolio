@@ -1,0 +1,325 @@
+@charset "UTF-8";
+
+.page {
+  background: #ffffff;
+  color: #111;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+}
+
+.header-inner {
+  max-width: 1040px;
+  height: 5vh;
+  margin: 0 auto;
+  padding: 90px 30px 10px  30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 40px;
+  color: #4a6b86;
+  letter-spacing: 0.02em;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  font-size: 12px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #222;
+  opacity: 0.75;
+}
+
+.nav a:hover { opacity: 1; }
+
+/* Hero */
+.hero {
+  padding: 0 0 28px;
+}
+
+.hero-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px 28px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 0;
+  align-items: stretch;
+  min-height: 260px;
+}
+
+.hero-panel {
+  background: #e9e9e9;
+  border-radius: 8px 0 0 8px;
+}
+
+/* ===== Hero 写真のサイズ固定 ===== */
+
+/* 写真の枠サイズを固定 */
+.hero-photo {
+  height: 60vh;              /* ← 枠の高さ（ここで固定） */
+  border-radius: 0 8px 8px 0;
+  overflow: hidden;
+}
+
+/* 縦写真でも枠が伸びないようにする */
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* 枠いっぱい */
+  object-position: center 10%; /* 写したい位置を微調整 */
+  display: block;
+}
+
+
+/* About */
+.about {
+  padding: 54px 0;
+}
+
+.about-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.section-head {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: #4a6b86;
+  font-weight: 600;
+}
+
+.about-text p {
+  margin: 0 0 12px;
+  line-height: 2.0;
+  color: #333;
+}
+
+.placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background:
+    linear-gradient(45deg, #eee 25%, transparent 25%),
+    linear-gradient(-45deg, #eee 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #eee 75%),
+    linear-gradient(-45deg, transparent 75%, #eee 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+  opacity: 0.55;
+}
+
+
+.projects {
+  /* 80vh から 300vh（画面3つ分の高さ）に変更 */
+  height: 300vh; 
+  position: relative;
+}
+
+.projects-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh; /* 固定される範囲は画面いっぱい */
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.projects-frame {
+  width: min(1040px, calc(100% - 56px));
+  height: min(66vh, 560px);
+  position: relative;
+}
+
+/* 重ねて切り替え */
+.project {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 30px;
+  align-items: center;
+
+  opacity: 0;
+  transform: translateY(12px);
+  filter: blur(10px);
+  pointer-events: none;
+
+  transition: opacity .65s ease, transform .65s ease, filter .65s ease;
+}
+
+.project.is-active {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+  pointer-events: auto;
+}
+
+.project-media {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f2f2f2;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+
+  height: 100%;          /* ← すでにあるならOK */
+  max-height: 560px;     /* ★ これを追加（好みで調整） */
+}
+
+
+/* 3つ目だけ写真を下にずらす */
+.project-offset .project-media img {
+  object-position: center 35%;
+}
+
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* 枠いっぱいに */
+  object-position: center; /* 必要なら調整 */
+  display: block;
+}
+
+
+.project-title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.project-desc {
+  margin: 0;
+  line-height: 2.0;
+  color: #333;
+}
+
+/* Footer */
+.footer {
+  padding: 70px 0 90px;
+}
+
+.footer-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* --- Archive Section --- */
+.archive {
+  padding: 100px 0;
+  background-color: #fff; /* 背景色は適宜調整してください */
+}
+
+.archive-inner {
+  max-width: 1100px; /* 全体の幅 */
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.archive-grid {
+  display: grid;
+  /* 横に3つ並べる設定（画面が狭くなると自動で調整） */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px 30px; /* 縦・横の隙間 */
+  margin-top: 60px;
+}
+
+.archive-item {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+/* ホバー時に少し浮き上がらせる */
+.archive-item:hover {
+  transform: translateY(-5px);
+}
+
+.archive-media {
+  width: 100%;
+  aspect-ratio: 3 / 2; /* 画像の比率を統一 */
+  overflow: hidden;
+  background-color: #eee;
+  margin-bottom: 15px;
+}
+
+.archive-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 比率を保ったまま枠を埋める */
+  transition: transform 0.5s ease;
+}
+
+.archive-item:hover .archive-media img {
+  transform: scale(1.05); /* ホバー時に画像を少し拡大 */
+}
+
+.archive-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.archive-category {
+  font-size: 0.85rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* スマホ対応：2列、もしくは1列にする調整 */
+@media (max-width: 768px) {
+  .archive-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 30px 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-inner,
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    border-radius: 8px 8px 0 0;
+    min-height: 140px;
+  }
+
+  .hero-photo {
+    border-radius: 0 0 8px 8px;
+  }
+
+  .projects-frame {
+    height: 74vh;
+  }
+
+  .project {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-media {
+    height: 46vh;
+  }
+}
+

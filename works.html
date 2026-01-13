@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/works2.css">
+</head>
+
+<body class="page">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">Portfolio</div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-panel"></div>
+
+      <div class="hero-photo">
+        <img src="images/profile.JPG" alt="Hero image">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2 class="section-head">About</h2>
+        <p class="jp">
+          ここに自己紹介文が入ります。制作の軸や得意なこと、興味のある分野などを短くまとめると見やすいです。
+        </p>
+        <p class="jp">
+          例：写真／グラフィック／Web など。テーマや世界観、こだわりを一言で。
+        </p>
+      </div>
+
+      <div class="about-media">
+        <!-- 任意：プロフィール画像があれば -->
+        <!-- <img src="images/profile.jpg" alt="Profile"> -->
+        <div class="placeholder" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Projects -->
+  <section class="projects" id="projects">
+    <div class="projects-sticky">
+      <div class="projects-frame">
+
+        <article class="project is-active">
+          <div class="project-media">
+            <img src="images/DSC09328.JPG" alt="作品1">
+          </div>
+          <div class="project-text">
+            <h3 class="project-title">2025まるごと祭 インスタレーション</h3>
+            <p class="project-desc jp">学校の文化祭である"まるごと祭"のテーマ「Soul of Tech」を表す作品を作った。
+            <p class="project-desc jp">ものをつくる時の"ゆらぎ"を表現するため、神山町の石を約6000個を使用し、約12m四方、高さ4mの大型作品を制作した。</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media">
+            <img src="images/DSC09200.JPG" alt="作品2">
+          </div>
+          <div class="project-text">
+            <h3 class="project-title">診断 × ブレスレット作り</h3>
+            <p class="project-desc jp">診断結果によって選べるパーツが変わるブレスレット</p>
+          </div>
+        </article>
+
+        <article class="project project-offset">
+          <div class="project-media">
+            <!-- 日本語ファイル名は公開時に事故りやすいので英数字推奨 -->
+            <img src="images/缶バッジチラシ完成版.JPG" alt="作品3">
+          </div>
+          <div class="project-text">
+            <h3 class="project-title">Work 03</h3>
+            <p class="project-desc jp">作品説明（短め）を入れる。情報設計・配色・コンセプトなど。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+<section class="archive" id="archive">
+  <div class="archive-inner">
+    <h2 class="section-head">Works Archive</h2>
+    
+    <div class="archive-grid">
+      <a href="#" class="archive-item">
+        <div class="archive-media">
+          <img src="images/DSC09328.JPG" alt="作品1">
+        </div>
+        <div class="archive-info">
+          <h3 class="archive-title">2025まるごと祭</h3>
+          <p class="archive-category">Installation</p>
+        </div>
+      </a>
+
+      <a href="#" class="archive-item">
+        <div class="archive-media">
+          <img src="images/DSC09200.JPG" alt="作品2">
+        </div>
+        <div class="archive-info">
+          <h3 class="archive-title">診断 × ブレスレット</h3>
+          <p class="archive-category">Product</p>
+        </div>
+      </a>
+
+      <a href="#" class="archive-item">
+        <div class="archive-media">
+          <img src="images/缶バッジチラシ完成版.JPG" alt="作品3">
+        </div>
+        <div class="archive-info">
+          <h3 class="archive-title">Work 03</h3>
+          <p class="archive-category">Graphic Design</p>
+        </div>
+      </a>
+
+      </div>
+  </div>
+</section>
+<footer class="footer" id="contact">
+  ...
+
+  <!-- Contact (簡易) -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <h2 class="section-head">Contact</h2>
+      <p class="jp">SNSやメールなどの連絡先をここに。</p>
+    </div>
+  </footer>
+
+  <script src="js/works2.js"></script>
+</body>
+</html>
